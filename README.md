@@ -1,14 +1,20 @@
+# 💰 Python Expense Tracker
 
-# Python Expense Tracker
+A simple and interactive web-based Expense Tracker built using Python Flask and SQLite to manage income and expenses efficiently.
 
-## Project Description
-A web-based financial management application
-built using Python and Flask.
+## 🚀 Features
 
-Users can track income, expenses, calculate
-balances and analyze monthly spending.
+- Add income and expense transactions.
+- View total income, expenses, and balance.
+- Edit existing transactions.
+- Delete transactions.
+- View monthly expense analytics.
+- Interactive charts using Plotly.
+- Store transaction data using SQLite.
+- Application logging for error tracking.
 
-## Technologies Used
+## 🛠️ Technologies Used
+
 - Python
 - Flask
 - SQLite
@@ -18,67 +24,82 @@ balances and analyze monthly spending.
 - CSS
 - JavaScript
 
-## Features
-- Add income and expenses
-- Edit transactions
-- Delete transactions
-- Calculate total income
-- Calculate total expenses
-- Available balance calculation
-- Monthly expense analytics
-- SQLite database integration
-- Application logging
-- Exception handling
+## 📂 Project Structure
 
-## Project Structure
-
+```text
 Python-Expense-Tracker/
-- app.py
-- database.py
-- requirements.txt
-- README.md
-- models/
-  - analytics.py
-- templates/
-  - index.html
-  - edit.html
-- static/
-  - style.css
-  - script.js
-- logs/
+│
+├── app.py
+├── database.py
+├── requirements.txt
+├── README.md
+├── models/
+│   └── analytics.py
+├── templates/
+│   ├── index.html
+│   └── edit.html
+├── static/
+│   ├── style.css
+│   └── script.js
+└── logs/
+```
 
-## Installation
+## ⚙️ Installation and Setup
 
-1. Clone the repository.
-2. Create a virtual environment.
-3. Install dependencies.
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/gayathiri-nagaraj/Python-Expense-Tracker.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd Python-Expense-Tracker
+```
+
+### 3. Create a virtual environment
+
+```bash
+python -m venv venv
+```
+
+### 4. Activate the virtual environment
+
+**Windows:**
+
+```bash
+venv\Scripts\activate
+```
+
+### 5. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-4. Run the application.
+### 6. Run the application
 
 ```bash
 python app.py
 ```
 
-5. Open http://127.0.0.1:5000
+Open your browser and visit:
 
-## Database Schema
+```text
+http://127.0.0.1:5000
+```
 
-Table: expenses
+## 📊 Project Highlights
 
-- id
-- title
-- amount
-- category
-- date
-- description
-- transaction_type
+This application helps users track their daily financial activities, monitor their spending habits, and understand monthly expenses through visual analytics.
 
-## Future Improvements
-- User authentication
-- Downloadable expense reports
-- Budget alerts
-- Advanced financial analytics
+## 👩‍💻 Developer
+
+**Gayathiri Nagaraj**
+
+- GitHub: [gayathiri-nagaraj](https://github.com/gayathiri-nagaraj)
+
+---
+
+⭐ If you find this project useful, consider giving it a star!
