@@ -89,6 +89,16 @@ Open your browser and visit:
 ```text
 http://127.0.0.1:5000
 ```
+## 📸 Screenshots
+
+### Dashboard
+<img src="./screenshots/dashboard.png" width="700">
+
+### Add Transaction
+<img src="./screenshots/add-transaction.png" width="700">
+
+### Monthly Analytics
+<img src="./screenshots/analytics.png" width="700">
 
 ## 📊 Project Highlights
 
