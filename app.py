@@ -1,10 +1,15 @@
 
+import os
+import logging
+
 from flask import Flask, render_template, request, redirect, url_for
 from database import get_connection, create_table
-import logging
 from models.analytics import get_monthly_expenses, create_expense_chart
 
 app = Flask(__name__)
+
+# Create logs folder automatically
+os.makedirs("logs", exist_ok=True)
 
 # Configure logging
 logging.basicConfig(
@@ -13,9 +18,8 @@ logging.basicConfig(
     format="%(asctime)s - %(levelname)s - %(message)s"
 )
 
+# Create database table
 create_table()
-
-
 
 
 @app.route("/")
@@ -61,7 +65,6 @@ def home():
         balance=balance,
         chart_html=chart_html
     )
-
 
 
 @app.route("/add", methods=["POST"])
@@ -158,6 +161,7 @@ def edit_expense(expense_id):
             ))
 
             conn.commit()
+
             logging.info("Expense updated: ID %s", expense_id)
 
             conn.close()
@@ -171,15 +175,10 @@ def edit_expense(expense_id):
     return render_template("edit.html", expense=expense)
 
 
-
-
 if __name__ == "__main__":
     try:
         logging.info("Expense Tracker application started")
-
-        app.run(debug=True)
+        app.run(debug=False)
 
     except Exception as error:
-        logging.exception(
-            "Application failed: %s", error
-        )
+        logging.exception("Application failed: %s", error)
